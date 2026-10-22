@@ -920,8 +920,18 @@ body,
 .music-dropdown {
   border: var(--rule);
   border-radius: var(--radius-control);
-  background: var(--color-surface);
+  background: var(--color-paper);
   box-shadow: none;
+}
+
+.toy-project-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.toy-project-list li + li {
+  margin-top: var(--space-xs);
 }
 
 .site-footer {
