@@ -13,7 +13,13 @@ Momentum and weight decay are both widely agreed-upon methods for the Adam-famil
 
 ## Momentum
 
-In an unconstrained weight space, we have a rather simple implementation of 
+In an unconstrained weight space, we have an intuitive and simple implementation of momentum: Polyak momentum, better known as the "momentum" in SGD Momentum. However, for Manifold Muon, there are two natural places for momentum to act. 
+
+I tested 6 variants of Manifold Muon to see if there's a clear winner in simple training tasks. 
+- No momentum
+- Ambient gradient: decayed sum of raw gradients
+- Tangent gradient: project decayed sum of raw gradients onto tangent space before solving
+- Heavy-ball momentum: 
 
 ## Weight Decay
 
