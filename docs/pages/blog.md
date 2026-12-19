@@ -32,7 +32,6 @@ permalink: /blog/
 
     <aside class="blog-filter-panel" aria-label="Post categories">
       <div class="tag-filters">
-        <div class="category-label">Filter</div>
         <button class="tag-btn active" type="button" data-tag="all" aria-pressed="true">All posts</button>
         {% assign tags = "" | split: "" %}
         {% for post in site.posts %}

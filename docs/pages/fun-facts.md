@@ -41,6 +41,15 @@ permalink: /fun-facts/
         <p class="image-credit">Rock images courtesy of <a href="https://library.brown.edu/create/rock50/rock-spaces/" target="_blank" rel="noopener noreferrer">Brown University Library</a>.</p>
       </div>
     </li>
+    <li>
+      <p>I also build little <button class="clickable-fore" type="button" data-dropdown="toy-projects-dropdown" aria-controls="toy-projects-dropdown" aria-expanded="false">toy projects</button>.</p>
+      <div id="toy-projects-dropdown" class="image-dropdown" hidden>
+        <ul class="toy-project-list">
+          <li><a href="https://lukeez.com/reading/" target="_blank" rel="noopener noreferrer">Reading list</a>: To keep track of papers I've read</li>
+          <li><a href="https://github.com/Liuike/AgentUsage" target="_blank" rel="noopener noreferrer">AgentUsage</a>: A Windows-native tray item that shows Codex usage limits</li>
+        </ul>
+      </div>
+    </li>
   </ul>
 </div>
 
