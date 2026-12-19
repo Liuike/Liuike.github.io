@@ -3,10 +3,10 @@ layout: home
 title: About
 ---
 
-Hi! I'm Luke. I'm an undergraduate student studying Math‑CS and Education Studies at Brown University. Before Brown, I attended [George School](https://www.georgeschool.org/) in Newtown, PA.
+Hi! I'm Luke, a junior studying Math‑CS and Education Studies at Brown University. 
 
-I'm interested in optimization for machine learning; I'm also exploring the field of world models. Outside of CS, I enjoy thinking about the psychology of teaching and learning and equitable education.
+I'm an undergraduate researcher at the E-GLAMOUR Lab at Brown University. I'm broadly interested in optimization and AI in education. Recently, I've been thinking about how choices in optimization methods may affect the methods we end up pursuing.   
 
-If you're interested in what I'm up to, check out my projects page. You can also see my blog for some yap on various topics. 
+Outside of CS, I enjoy learning about the psychology of teaching and learning. I also fence!
 
-I'm all over the place when it comes to hobbies, so feel free to take a look at my fun page!
+I occasionally write about things I'm working on, personal life, and whatever else comes to mind.

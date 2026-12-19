@@ -34,6 +34,10 @@ permalink: /projects/
                 {% if project.external_url %}
                   <h3 class="project-title">{{ project.title }}</h3>
                   <a class="project-link" href="{{ project.external_url }}" target="_blank" rel="noopener noreferrer">View Project</a>
+                  {% if project.report_url %}
+                    <span aria-hidden="true"> · </span>
+                    <a class="project-link" href="{{ project.report_url | relative_url }}" target="_blank" rel="noopener noreferrer">Report</a>
+                  {% endif %}
                 {% else %}
                   <h3 class="project-title">{{ project.title }}</h3>
                 {% endif %}
